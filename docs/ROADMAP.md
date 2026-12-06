@@ -14,15 +14,15 @@
 - [x] Verify Alembic upgrade + `scripts/bootstrap_db.py` + `ruff check` + commit
 
 ## Milestone 2: Market Data System & Portfolio Management (with Screenshot Import)
-- [ ] Implement canonical data contracts (`backend/data/models.py`) and Provider Adapter ABCs (`backend/data/interfaces.py`)
-- [ ] Implement cache, token-bucket rate limiter, exponential backoff retry, and data quality scoring (`backend/data/cache.py`, `quality.py`)
-- [ ] Implement `yfinance` provider (delayed quotes/bars/actions/news, MultiIndex-safe)
-- [ ] Implement SEC EDGAR provider (CIK map, XBRL CompanyFacts fundamentals, Submissions filings)
-- [ ] Implement FRED macro provider (`DGS10`, `DGS2`, `T10Y2Y`, `FEDFUNDS`, `CPIAUCSL`, `PCEPI`, `BAMLH0A0HYM2`, `VIXCLS`, `UNRATE`)
-- [ ] Implement Nasdaq Trader US universe provider (`nasdaqlisted.txt` + `otherlisted.txt`, leveraged/inverse classification)
-- [ ] Implement commercial provider adapters (`Polygon`, `FMP`, `Finnhub`) with graceful key-gated error handling & mock tests
-- [ ] Implement Portfolio Management (`validation.py`, `csv_importer.py`, `screenshot_parser.py`, `service.py`) with strict `pending_review -> confirmed` workflow, cash separation, multi-account, historical snapshots, and live valuation
-- [ ] Write & pass unit/integration tests (`test_data_providers.py`, `test_portfolio.py`, `test_screenshot_import.py`) + commit
+- [x] Implement canonical data contracts (`backend/data/models.py`) and Provider Adapter ABCs (`backend/data/interfaces.py`)
+- [x] Implement cache, token-bucket rate limiter, exponential backoff retry, and data quality scoring (`backend/data/cache.py`, `quality.py`)
+- [x] Implement `yfinance` provider (delayed quotes/bars/actions/news, MultiIndex-safe)
+- [x] Implement SEC EDGAR provider (CIK map, XBRL CompanyFacts fundamentals, Submissions filings)
+- [x] Implement FRED macro provider (`DGS10`, `DGS2`, `T10Y2Y`, `FEDFUNDS`, `CPIAUCSL`, `PCEPI`, `BAMLH0A0HYM2`, `VIXCLS`, `UNRATE`)
+- [x] Implement Nasdaq Trader US universe provider (`nasdaqlisted.txt` + `otherlisted.txt`, leveraged/inverse classification)
+- [x] Implement commercial provider adapters (`Polygon`, `FMP`, `Finnhub`) with graceful key-gated error handling & mock tests
+- [x] Implement Portfolio Management (`validation.py`, `csv_importer.py`, `screenshot_parser.py`, `service.py`) with strict `pending_review -> confirmed` workflow, cash separation, multi-account, historical snapshots, and live valuation
+- [x] Write & pass unit/integration tests (`test_data_providers.py`, `test_portfolio.py`, `test_screenshot_import.py`) + commit
 
 ## Milestone 3: Quantitative Core Engine & Independent Backtester
 - [ ] Implement Cross-Sectional Multi-Factor Model (`backend/quant/factors.py`) for Stocks (6 categories, sector-relative z-scores, winsorization) & ETFs + OOS Rank IC validation

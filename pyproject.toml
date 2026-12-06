@@ -57,6 +57,7 @@ ignore = ["E501", "B008"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+asyncio_default_fixture_loop_scope = "function"
 markers = [
     "real_data: live network integration tests hitting real market/macro/SEC endpoints",
 ]
