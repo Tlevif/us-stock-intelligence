@@ -8,6 +8,7 @@ from typing import Any
 from sqlalchemy import JSON, Engine, create_engine, event
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
+from sqlalchemy.pool import StaticPool
 
 from config.settings import get_settings
 
@@ -28,14 +29,16 @@ def create_db_engine(database_url: str | None = None) -> Engine:
     """Create a configured SQLAlchemy Engine for PostgreSQL or SQLite."""
     url = database_url or get_settings().database_url
     connect_args: dict[str, Any] = {}
+    engine_kwargs: dict[str, Any] = {"pool_pre_ping": True, "future": True}
     if url.startswith("sqlite"):
         connect_args["check_same_thread"] = False
+        if url == "sqlite:///:memory:":
+            engine_kwargs["poolclass"] = StaticPool
 
     engine = create_engine(
         url,
         connect_args=connect_args,
-        pool_pre_ping=True,
-        future=True,
+        **engine_kwargs,
     )
 
     if url.startswith("sqlite"):

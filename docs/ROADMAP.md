@@ -34,12 +34,12 @@
 - [x] Write & pass quant/backtest tests (including anti-look-ahead invariance test) + commit
 
 ## Milestone 4: Market Scanner, AI Research, Event Engine, Strategy Report, What-If & FastAPI
-- [ ] Implement US Market Scanner (`backend/scanner/service.py`) syncing full US equities/ETFs and ranking top N candidates
-- [ ] Implement Prompt-Injection Sanitizer & AI Research Engine (`backend/ai/`, `backend/research/service.py`) separating confirmed facts, market expectations, and model inferences
-- [ ] Implement Event-Driven Engine & APScheduler (`backend/events/engine.py`, `scheduler.py`) with P0/P1/P2 severity, dedup/merge, retry tracking, and 9-step audit trail
-- [ ] Implement 8-section Strategy Report & What-If Simulator (`backend/decision/strategy_report.py`, `whatif.py`)
-- [ ] Implement FastAPI REST API (`backend/schemas/`, `backend/api/`, `backend/main.py`)
-- [ ] Write & pass scanner, research, event, strategy, what-if, and FastAPI integration tests + commit
+- [x] Implement US Market Scanner (`backend/scanner/service.py`) syncing full US equities/ETFs and ranking top N candidates
+- [x] Implement Prompt-Injection Sanitizer & AI Research Engine (`backend/ai/`, `backend/research/service.py`) separating confirmed facts, market expectations, and model inferences
+- [x] Implement Event-Driven Engine & APScheduler (`backend/events/engine.py`, `scheduler.py`) with P0/P1/P2 severity, dedup/merge, retry tracking, and 9-step audit trail
+- [x] Implement 8-section Strategy Report & What-If Simulator (`backend/decision/strategy_report.py`, `whatif.py`)
+- [x] Implement FastAPI REST API (`backend/schemas/`, `backend/api/`, `backend/main.py`)
+- [x] Write & pass scanner, research, event, strategy, what-if, and FastAPI integration tests + commit
 
 ## Milestone 5: 8-Page Dark Financial Terminal UI, Docker Compose, Real-Data Smoke & CI
 - [ ] Implement dark-first Streamlit theme, Plotly charts, HTTP API client, and all 8 pages (`Dashboard`, `Portfolio`, `Market Scanner`, `Research`, `Strategy`, `Event Center`, `What-If Analysis`, `Settings`)
