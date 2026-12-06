@@ -1,0 +1,3 @@
+{
+  "install": "sed -i '/case \\$- in/,/esac/d' ~/.bashrc 2>/dev/null || true && ([ -d /home/antigravity/.venv ] || python3 -m venv /home/antigravity/.venv) && /home/antigravity/.venv/bin/pip install --upgrade pip && /home/antigravity/.venv/bin/pip install -e \".[dev]\" && (grep -qxF 'export PATH=\"/home/antigravity/.venv/bin:$PATH\"' ~/.bashrc || echo 'export PATH=\"/home/antigravity/.venv/bin:$PATH\"' >> ~/.bashrc)"
+}
