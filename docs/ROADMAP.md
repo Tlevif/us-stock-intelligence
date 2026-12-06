@@ -25,13 +25,13 @@
 - [x] Write & pass unit/integration tests (`test_data_providers.py`, `test_portfolio.py`, `test_screenshot_import.py`) + commit
 
 ## Milestone 3: Quantitative Core Engine & Independent Backtester
-- [ ] Implement Cross-Sectional Multi-Factor Model (`backend/quant/factors.py`) for Stocks (6 categories, sector-relative z-scores, winsorization) & ETFs + OOS Rank IC validation
-- [ ] Implement Multi-Horizon Return Forecast Engine (`backend/quant/forecasting.py`) for 5d/20d/60d + EWMA/GARCH(1,1) + strict walk-forward OOS metrics (MAE, RMSE, Directional Accuracy, Coverage, Brier)
-- [ ] Implement Market Regime Engine (`backend/quant/regime.py`): Rule-Based engine + 3-state Gaussian HMM OOS comparator
-- [ ] Implement Portfolio Risk Engine (`backend/quant/risk.py`): Historical/EWMA vol, Ledoit-Wolf shrinkage covariance, correlation matrix, VaR/CVaR, Max Drawdown, Beta, Leveraged ETF path/drag & Stress Testing
-- [ ] Implement CVaR-Constrained Portfolio Optimizer (`backend/quant/optimizer.py`): `cvxpy` Rockafellar-Uryasev CVaR + Equal Weight + Risk Parity (`skfolio`) + Current Portfolio benchmarks, integer-share discretization, post-discretization risk recomputation, small-account feasibility fallback, and HOLD / NO TRADE gate
-- [ ] Implement Model Registry (`backend/quant/model_registry.py`) & Walk-Forward Backtesting Engine (`backend/quant/backtest.py`) with anti-look-ahead, tx cost/slippage, and survivorship controls
-- [ ] Write & pass quant/backtest tests (including anti-look-ahead invariance test) + commit
+- [x] Implement Cross-Sectional Multi-Factor Model (`backend/quant/factors.py`) for Stocks (6 categories, sector-relative z-scores, winsorization) & ETFs + OOS Rank IC validation
+- [x] Implement Multi-Horizon Return Forecast Engine (`backend/quant/forecasting.py`) for 5d/20d/60d + EWMA/GARCH(1,1) + strict walk-forward OOS metrics (MAE, RMSE, Directional Accuracy, Coverage, Brier)
+- [x] Implement Market Regime Engine (`backend/quant/regime.py`): Rule-Based engine + 3-state Gaussian HMM OOS comparator
+- [x] Implement Portfolio Risk Engine (`backend/quant/risk.py`): Historical/EWMA vol, Ledoit-Wolf shrinkage covariance, correlation matrix, VaR/CVaR, Max Drawdown, Beta, Leveraged ETF path/drag & Stress Testing
+- [x] Implement CVaR-Constrained Portfolio Optimizer (`backend/quant/optimizer.py`): `cvxpy` Rockafellar-Uryasev CVaR + Equal Weight + Risk Parity (`skfolio`) + Current Portfolio benchmarks, integer-share discretization, post-discretization risk recomputation, small-account feasibility fallback, and HOLD / NO TRADE gate
+- [x] Implement Model Registry (`backend/quant/model_registry.py`) & Walk-Forward Backtesting Engine (`backend/quant/backtest.py`) with anti-look-ahead, tx cost/slippage, and survivorship controls
+- [x] Write & pass quant/backtest tests (including anti-look-ahead invariance test) + commit
 
 ## Milestone 4: Market Scanner, AI Research, Event Engine, Strategy Report, What-If & FastAPI
 - [ ] Implement US Market Scanner (`backend/scanner/service.py`) syncing full US equities/ETFs and ranking top N candidates
