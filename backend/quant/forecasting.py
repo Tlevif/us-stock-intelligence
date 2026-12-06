@@ -193,16 +193,16 @@ class ReturnForecastEngine:
             y_train = np.clip(train_window["target"].to_numpy(), -0.6, 0.6)
             scaler = StandardScaler()
             X_scaled = scaler.fit_transform(X_train)
-            ridge = Ridge(alpha=15.0)
+            ridge = Ridge(alpha=50.0)
             ridge.fit(X_scaled, y_train)
 
             x_curr = feats[["mom_5", "mom_20", "mom_60", "ema_spread", "vol_20"]].iloc[[-1]].to_numpy()
             pred_raw = float(ridge.predict(scaler.transform(x_curr))[0])
-            r_reg = float(np.clip(pred_raw, -3.0 * sigma_h, 3.0 * sigma_h))
+            r_reg = float(np.clip(pred_raw, -1.5 * sigma_h, 1.5 * sigma_h))
             reg_samples = len(train_window)
 
         expected_ret = float(
-            np.clip(0.45 * r_reg + 0.30 * r_mom + 0.25 * r_hist, -0.50, 0.50)
+            np.clip(0.35 * r_reg + 0.35 * r_mom + 0.30 * r_hist, -0.35, 0.35)
         )
 
         # 80% prediction interval blending parametric & empirical distribution

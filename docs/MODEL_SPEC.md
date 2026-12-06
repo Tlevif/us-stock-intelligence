@@ -101,7 +101,9 @@ Implements a 3-state diagonal Gaussian HMM (Baum-Welch EM on trailing return + r
 
 Using historical/bootstrap return scenarios $s \in \{1,\dots,S\}$ ($p_s = 1/S$) via Rockafellar-Uryasev linear formulation in **CVXPY** (`CLARABEL` / `HIGHS` / `SCS`):
 
-$$\max_{w, \zeta, u \ge 0} \; \mu^T w + r_{\text{cash}} \left(1 - \mathbf{1}^T w\right) - \lambda \left(\zeta + \frac{1}{(1-\alpha)S}\sum_{s=1}^S u_s\right) - \gamma \cdot c_{\text{tx}}^T |w - w_0| - \eta \cdot \|w - w_0\|_1$$
+$$\max_{w, \zeta, u \ge 0} \; \mu^T w + r_{\text{cash}} \left(1 - \mathbf{1}^T w\right) - (0.15\lambda) \left(\zeta + \frac{1}{(1-\alpha)S}\sum_{s=1}^S u_s\right) - \gamma \cdot c_{\text{tx}}^T |w - w_0| - (0.01\eta) \cdot \frac{1}{2}\|w - w_0\|_1$$
+
+*(Note: scaling factors $0.15$ on $\lambda$ and $0.01$ on $\eta$ place CVaR and turnover regularization on the same return scale as 20-day expected returns $\mu \sim 1\%\text{–}5\%$.)*
 
 Subject to:
 - $u_s \ge -r_s^T w - \zeta, \; u_s \ge 0$

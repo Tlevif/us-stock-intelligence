@@ -402,7 +402,7 @@ class CVaRPortfolioOptimizer:
         port_ret_expr = mu @ w + r_cash * (1.0 - cp.sum(w))
         objective = cp.Maximize(
             port_ret_expr
-            - cfg.risk_aversion_lambda * cvar_expr
+            - (cfg.risk_aversion_lambda * 0.15) * cvar_expr
             - cfg.tx_cost_gamma * tx_cost_expr
             - (cfg.turnover_eta * 0.01) * turnover_expr
         )
@@ -716,7 +716,7 @@ class CVaRPortfolioOptimizer:
         var = float(np.quantile(scen_losses, cfg.cvar_confidence))
         tail = scen_losses[scen_losses >= var]
         cvar = float(np.mean(tail)) if len(tail) else var
-        return port_ret - cfg.risk_aversion_lambda * max(0.0, cvar)
+        return port_ret - (cfg.risk_aversion_lambda * 0.15) * max(0.0, cvar)
 
     @staticmethod
     def _trade_rationale(ticker: str, action: str, delta_q: float, exp_ret: float) -> str:

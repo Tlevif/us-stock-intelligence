@@ -121,6 +121,8 @@ class RuleBasedRegimeEngine:
         elif "VIX" in price_panel.columns and not price_panel["VIX"].dropna().empty:
             vs = price_panel["VIX"].dropna()
             vix_level = float(vs.iloc[-1])
+        elif _macro_val(macro_latest, "VIXCLS") is not None:
+            vix_level = _macro_val(macro_latest, "VIXCLS")
         elif "SPY" in price_panel.columns:
             spy_rets = price_panel["SPY"].dropna().pct_change().dropna()
             if len(spy_rets) >= 20:

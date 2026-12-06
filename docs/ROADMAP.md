@@ -42,8 +42,8 @@
 - [x] Write & pass scanner, research, event, strategy, what-if, and FastAPI integration tests + commit
 
 ## Milestone 5: 8-Page Dark Financial Terminal UI, Docker Compose, Real-Data Smoke & CI
-- [ ] Implement dark-first Streamlit theme, Plotly charts, HTTP API client, and all 8 pages (`Dashboard`, `Portfolio`, `Market Scanner`, `Research`, `Strategy`, `Event Center`, `What-If Analysis`, `Settings`)
-- [ ] Implement `Dockerfile.backend`, `Dockerfile.frontend`, `docker-compose.yml`, CI workflow (`.github/workflows/ci.yml`), `scripts/sync_universe.py`, `scripts/run_smoke_real.py`
-- [ ] Verify real live data end-to-end (`scripts/run_smoke_real.py` + `pytest -m real_data`)
-- [ ] Verify full Docker Compose stack (`postgres`, `redis`, `backend`, `frontend`) healthy & end-to-end HTTP verification (leaving DB clean of temporary smoke accounts)
-- [ ] Finalize documentation, verify 0 lint/test failures, and commit
+- [x] Implement dark-first Streamlit theme, Plotly charts, HTTP API client, and all 8 pages (`Dashboard`, `Portfolio`, `Market Scanner`, `Research`, `Strategy`, `Event Center`, `What-If Analysis`, `Settings`)
+- [x] Implement `Dockerfile.backend`, `Dockerfile.frontend`, `docker-compose.yml`, CI workflow (`.github/workflows/ci.yml`), `scripts/sync_universe.py`, `scripts/run_smoke_real.py`
+- [x] Verify real live data end-to-end (`scripts/run_smoke_real.py` + `pytest -m real_data`)
+- [x] Verify full Docker Compose stack (`postgres`, `redis`, `backend`, `frontend`) healthy & end-to-end HTTP verification (leaving DB clean of temporary smoke accounts)
+- [x] Finalize documentation, verify 0 lint/test failures, and commit
