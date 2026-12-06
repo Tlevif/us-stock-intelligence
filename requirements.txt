@@ -1,0 +1,36 @@
+# Web & API
+fastapi>=0.115
+uvicorn[standard]>=0.32
+streamlit>=1.40
+httpx>=0.27
+python-multipart>=0.0.12
+pydantic>=2.9
+pydantic-settings>=2.6
+
+# Database, Cache & Scheduling
+sqlalchemy>=2.0.35
+alembic>=1.14
+psycopg[binary]>=3.2
+redis>=5.2
+apscheduler>=3.10.4
+
+# Quant, Data & Visualization
+pandas>=2.2,<3.0
+numpy>=1.26,<2.3
+scipy>=1.14
+scikit-learn>=1.5
+cvxpy>=1.5
+pyportfolioopt>=1.5.6
+skfolio>=0.6
+arch>=7.0
+plotly>=5.24
+yfinance>=0.2.54
+
+# AI & Image Processing
+openai>=1.55
+pillow>=10.4
+
+# Dev & Test
+pytest>=8.3
+pytest-asyncio>=0.24
+ruff>=0.8
